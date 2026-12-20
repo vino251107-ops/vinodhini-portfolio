@@ -400,6 +400,10 @@ footer {
   transform: translateY(35px);
   transition: opacity .8s ease, transform .8s ease;
 }
+.hero-image.reveal {
+  opacity: 1;
+  transform: none;
+}
 .reveal.active {
   opacity: 1;
   transform: translateY(0);
