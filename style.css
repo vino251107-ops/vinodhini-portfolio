@@ -108,7 +108,12 @@ header {
 .glow-one { background: #8b5cf6; top: 5%; left: 5%; }
 .glow-two { background: #06b6d4; bottom: 0; right: 5%; }
 
-.hero-content, .hero-image { position: relative; z-index: 1; }
+.hero-content, .hero-image {
+  position: relative;
+  z-index: 1;
+  opacity: 1;
+  transform: none;
+ }
 
 .welcome {
   color: var(--cyan);
